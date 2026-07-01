@@ -55,17 +55,17 @@
 	"devDependencies": {
 		"@eslint/markdown": "^8.0.1",
 		"@sindresorhus/tsconfig": "^8.0.1",
-		"@types/node": "^25.5.0",
+		"@types/node": "^26.0.1",
 		"@typescript-eslint/parser": "^8.44.0",
 		"@typescript/vfs": "^1.6.1",
 		"dedent": "^1.7.0",
 		"eslint": "^10.1.0",
 		"expect-type": "^1.2.2",
-		"npm-run-all2": "^8.0.4",
+		"npm-run-all2": "^9.0.2",
 		"tsd": "^0.33.0",
-		"typescript": "^5.9.2",
+		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.47.0",
-		"xo": "^2.0.2"
+		"xo": "^3.0.2"
 	},
 	"tsd": {
 		"compilerOptions": {
